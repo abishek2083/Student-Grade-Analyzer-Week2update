@@ -6,10 +6,6 @@ Explore sales trends, product performance and sales by city using Python, Pandas
 ## Dataset
 The two included CSVs are **synthetic practice data**, not real company records. They let the project run immediately and demonstrate combining multiple CSV files.
 
-For a real public retail dataset, download Tableau's Sample - Superstore from:
-https://public.tableau.com/app/learn/sample-data
-
-Place the CSV in `data/raw/`. The script expects columns `Order Date`, `Product`, `City`, `Quantity`, and `Sales`. If using Tableau's file, rename `Product Name` to `Product` (or update the required column name in the script). Multiple CSVs in the folder are automatically combined.
 
 ## Structure
 - `analyze_sales.py` — cleaning, analysis and charts
