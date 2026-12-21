@@ -1,5 +1,4 @@
 # Sales Data Analysis Using Python — Week 2
-**Author:** Abishek PV | **Department:** AIML
 
 ## Objective
 Explore sales trends, product performance and sales by city using Python, Pandas, NumPy and Matplotlib.
